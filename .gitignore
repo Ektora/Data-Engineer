@@ -1,2 +1,5 @@
 packages_for_lambda
 .env
+data
+.venv
+*.code-workspace
